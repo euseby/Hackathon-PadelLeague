@@ -148,29 +148,6 @@ Backend-ul vine cu `Dockerfile` inclus:
 
 ---
 
-## 🏆 Hackathon Scoring
-
-| Criteriu | Punctaj maxim | Status |
-|----------|:-------------:|:------:|
-| Data Model (PostgreSQL schema) | 10 pts | ✅ |
-| Core Features (bracket, scores, profiles) | 30 pts | ✅ |
-| UX & Clarity (Organizer vs Spectator) | 25 pts | ✅ |
-| Live Scores (SSE) | 5 pts | ✅ |
-| ELO Algorithm | 4 pts | ✅ |
-| Player Profiles | 5 pts | ✅ |
-| Spectator view fără login | 3 pts | ✅ |
-| Stabilitate & Error Handling | 7 pts | ✅ |
-
-**Total posibil: 89 pts** 🎯
-
----
-
-## 🤝 Contribuitori
-
-Built with ☕, 🧠 și destul de multă adrenalină de hackathon.
-
----
-
 <div align="center">
   <strong>PadelLeague</strong> — Because your tournament deserves better than a WhatsApp group.
 </div>
